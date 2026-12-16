@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="https://tanvir0072309.github.io/Tanvir0072309/"><img src="assets/desktop.svg" width="100%" alt="Tanvir’s Fedora-style laptop. Click to open"></a>
+<picture><img src="assets/desktop.svg" width="100%" alt="Pathan Tanvir Khan’s laptop showing About, Experience, Projects, Skills, Awards and Contact"></picture>
 
-**💻 Click the laptop to get all my details: open any app on the screen.**
+<a href="https://tanvir0072309.github.io/Tanvir0072309/"><img src="https://img.shields.io/badge/Use_laptop-3584e4?style=for-the-badge&logo=fedora&logoColor=white" height="42" alt="Use laptop"></a>
 
 </div>
