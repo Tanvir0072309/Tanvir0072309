@@ -1,7 +1,7 @@
 <div align="center">
 
-<picture><img src="assets/desktop.svg" width="100%" alt="Pathan Tanvir Khan’s laptop, opening About, Projects, Skills, Experience and Contact"></picture>
+<a href="https://tanvir0072309.github.io/Tanvir0072309/"><img src="assets/desktop.svg" width="100%" alt="Tanvir’s Fedora-style laptop. Click to open"></a>
 
-**💻 Watch the laptop: all my details open on its screen.**
+**💻 Click the laptop to get all my details: open any app on the screen.**
 
 </div>
